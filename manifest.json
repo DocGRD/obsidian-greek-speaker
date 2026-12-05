@@ -5,6 +5,6 @@
   "minAppVersion": "1.0.0",
   "description": "Turns Google TTS links in Greek lemma notes into speaker buttons that play (and cache) Greek audio.",
   "author": "Glenn Dewar",
-  "fundingUrl": "https://ko-fi.com/PLACEHOLDER",
+  "fundingUrl": "https://ko-fi.com/glenndewar",
   "isDesktopOnly": false
 }

@@ -3,9 +3,8 @@ const { Plugin, Notice, PluginSettingTab, Setting, requestUrl, normalizePath } =
 const DIR = "Attachments/Audio/Greek";
 const MAX_Q = 200;
 const TTS = "https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=el&q=";
-// Placeholder until the real Ko-fi page is set. Keep in sync with manifest.json fundingUrl
-// and .github/FUNDING.yml.
-const FUNDING_URL = "https://ko-fi.com/PLACEHOLDER";
+// Keep in sync with manifest.json fundingUrl and .github/FUNDING.yml.
+const FUNDING_URL = "https://ko-fi.com/glenndewar";
 const BROWSER_HEADERS = {
   "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
   "Referer": "https://translate.google.com/",

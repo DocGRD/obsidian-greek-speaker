@@ -47,7 +47,7 @@ BRAT installs `main.js`, `manifest.json`, and `styles.css` from a GitHub release
 
 Greek Speaker is free. If you find it useful, you can give a gift from **Settings → Greek Speaker**. The setting reads “If you find this useful, you can give a gift,” and the **Give a gift** button opens a Ko-fi page.
 
-The Ko-fi address in this repository is a placeholder, `https://ko-fi.com/PLACEHOLDER`, until the real page is added.
+The Ko-fi address is [https://ko-fi.com/glenndewar](https://ko-fi.com/glenndewar).
 
 ## License
 
